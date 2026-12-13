@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="pl-PL">
+<html>
+<head>
+<meta charset="utf-8">
+<title>FORMULARZ TURNIEJ GAMINGOWY</title>
+</head>
+
+<body bgcolor="#0000FF">
+
+<center>
+<h1>Formularz rejestracji do turnieju gamingowego</h1>
+</center>
+
+<form enctype="text/plain" action="mailto:mkryniew@ids.gda.pl" subject="Nazwisko ucznia" method="Post">
+
+<table width="100%" cellpadding="8">
+
+<tr height="200">
+
+<td width="35%" valign="top">
+
+<b>Imię</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input name="imie" size="22">
+<br><br>
+
+<b>Nazwisko</b> &nbsp;
+<input name="nazwisko" size="22" maxlength="30">
+<br><br>
+
+<b>Nick</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input name="nick" size="22">
+<br><br>
+
+<b>E-mail</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input name="email" size="22">
+<br><br> 
+
+<b>NR.TEL.</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input name="nr.tel." size="22">
+<br><br>
+
+<b>Hasło</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type="password" name="haslo" size="22">
+
+</td>
+
+<td width="30%" valign="top">
+
+<center>
+<b>GATUNEK</b>
+</center>
+<br>
+<input type="radio" name="gatunek" value="FPS"> FPS
+<br>
+<input type="radio" name="gatunek" value="Wyscigi"> Wyścigi
+<br>
+<input type="radio" name="gatunek" value="Strategiczne"> Strategiczne
+<br><br>
+
+<b>PORA GRY</b>
+<br><br>
+<input type="checkbox" name="pora" value="Rano" checked> Rano
+<br>
+<input type="checkbox" name="pora" value="Poludnie"> Południe
+<br>
+<input type="checkbox" name="pora" value="Popoludnie"> Popołudnie
+<br>
+<input type="checkbox" name="pora" value="Wieczor"> Wieczór
+<br>
+<input type="checkbox" name="pora" value="Noc"> Noc
+<br><br>
+<td width="35%" valign="top">
+<center>
+<b>SPRZĘT</b>
+</center>
+
+<input type="checkbox" name="sprzet" value="Komputer"> Komputer
+<br>
+<input type="checkbox" name="sprzet" value="Laptop"> Laptop
+<br>
+<input type="checkbox" name="sprzet" value="Konsola"> Konsola
+<br>
+<input type="checkbox" name="sprzet" value="Telefon"> Telefon
+
+<br><br>
+
+<b>DODATKOWE OPCJE</b>
+<br><br>
+
+<input type="checkbox" name="opcja" value="Druzyna"> Mam drużynę
+<br>
+<input type="checkbox" name="opcja" value="Szukam"> Szukam drużyny
+<br>
+<input type="checkbox" name="opcja" value="Solo"> Gram solo
+
+</td>
+
+</tr>
+
+<tr height="250">
+
+<td valign="top">
+
+<b>WYBÓR GRY</b>
+<br><br>
+
+<ul>
+
+<li>Gra
+<select name="gra">
+<option value="CS2" selected>CS2</option>
+<option value="Fortnite">Fortnite</option>
+<option value="Valorant">Valorant</option>
+<option value="GTA V">GTA V</option>
+<option value="Minecraft">Minecraft</option>
+</select>
+</li>
+
+<br>
+
+<li>Platforma
+<select name="platforma">
+<option value="PC">PC</option>
+<option value="Xbox">Xbox</option>
+<option value="Playstation">Playstation</option>
+<option value="Telefon">Telefon</option>
+</select>
+</li>
+
+<br>
+
+<li>Poziom umiejętności
+<select name="poziom">
+<option value="Niski">Niski</option>
+<option value="Sredni" selected>Średni</option>
+<option value="Wysoki">Wysoki</option>
+</select>
+</li>
+
+</ul>
+
+</td>
+
+<td valign="top">
+
+<b>TRYB GRY</b>
+<br><br>
+
+<input type="radio" name="tryb" value="Solo" checked> SOLO
+<br>
+<input type="radio" name="tryb" value="Duety"> DUETY
+<br>
+<input type="radio" name="tryb" value="Trio"> TRIO
+<br>
+<input type="radio" name="tryb" value="Druzyna"> DRUŻYNA
+<br><br>
+
+<b>ZGODY</b>
+<br><br>
+
+<input type="checkbox" name="zgoda" value="Regulamin" checked> REGULAMIN
+
+<input type="checkbox" name="zgoda" value="Zasady"> ZASADY
+
+<input type="checkbox" name="zgoda" value="Fair play"> FAIR PLAY
+
+<input type="checkbox" name="zgoda" value="Kontakt"> KONTAKT
+
+</td>
+
+</tr>
+
+<tr height="150">
+
+<td colspan="3">
+
+<center>
+<b>DODATKOWE INFORMACJE</b>
+<br><br>
+
+<textarea name="informacje" cols="60" rows="5">Napisz coś o sobie i doświadczeniu w grach</textarea>
+
+</center>
+
+</td>
+
+</tr>
+
+<tr height="100">
+
+<td colspan="3">
+
+<center>
+
+&nbsp;&nbsp;&nbsp;
+
+<input type="reset" value="CZYŚĆ" style="height:60px;width:150px">
+
+&nbsp;&nbsp;&nbsp;
+
+<input type="submit" value="WYŚLIJ" style="height:60px;width:150px">
+
+</center>
+
+</td>
+
+</tr>
+
+</table>
+
+</form>
+
+</body>
+</html>
